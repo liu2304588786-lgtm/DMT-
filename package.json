@@ -1,0 +1,16 @@
+{
+  "name": "enat-auto-minter",
+  "version": "1.0.0",
+  "description": "eNAT 自动 mint 脚本",
+  "type": "module",
+  "main": "minter.js",
+  "scripts": {
+    "start": "node minter.js both",
+    "history": "node minter.js history",
+    "realtime": "node minter.js realtime"
+  },
+  "dependencies": {
+    "viem": "^2.21.0",
+    "dotenv": "^16.4.5"
+  }
+}
