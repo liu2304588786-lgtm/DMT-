@@ -99,3 +99,13 @@ npm start
 ## 许可证
 
 如需开源发布，建议后续补充 `LICENSE` 文件。
+
+<!-- felix-ai-shop:start -->
+
+---
+
+### 🛒 Felix AI 工具小铺
+
+各种低价 AI 工具，稳定直供 → **[felixaitools.shop/](https://felixaitools.shop/)**
+
+<!-- felix-ai-shop:end -->
